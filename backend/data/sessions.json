@@ -1,0 +1,32 @@
+[
+  {
+    "session_id": "3b3bec00-6800-41e6-9a13-0015fd0139d7",
+    "timestamp": "2026-01-10T09:56:10.035Z",
+    "phase": "rest",
+    "dominant_frequency_hz": 2.440593405,
+    "peak_amplitude": 0.002679394,
+    "power_spectral_density": 1.172046113,
+    "session_day": 1,
+    "sampling_duration_sec": 30
+  },
+  {
+    "session_id": "3b3bec00-6800-41e6-9a13-0015fd0139d7",
+    "timestamp": "2026-01-10T09:56:57.154Z",
+    "phase": "postural",
+    "dominant_frequency_hz": 0.108810683,
+    "peak_amplitude": 0.102426446,
+    "power_spectral_density": 510.6640013,
+    "session_day": 1,
+    "sampling_duration_sec": 30
+  },
+  {
+    "session_id": "3b3bec00-6800-41e6-9a13-0015fd0139d7",
+    "timestamp": "2026-01-10T09:57:21.656Z",
+    "phase": "action",
+    "dominant_frequency_hz": 0.996325113,
+    "peak_amplitude": 0.137025111,
+    "power_spectral_density": 426.8268467,
+    "session_day": 1,
+    "sampling_duration_sec": 30
+  }
+]

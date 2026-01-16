@@ -1,0 +1,95 @@
+[
+    {
+      "session_id": "pt-day1-rest",
+      "timestamp": "2026-01-01T12:00:00Z",
+      "phase": "rest",
+      "dominant_frequency_hz": 9.5,
+      "peak_amplitude": 0.4,
+      "power_spectral_density": 0.15,
+      "session_day": 1,
+      "sampling_duration_sec": 30
+    },
+    {
+      "session_id": "pt-day1-postural",
+      "timestamp": "2026-01-01T12:05:00Z",
+      "phase": "postural",
+      "dominant_frequency_hz": 10.2,
+      "peak_amplitude": 0.6,
+      "power_spectral_density": 0.20,
+      "session_day": 1,
+      "sampling_duration_sec": 30
+    },
+    {
+      "session_id": "pt-day1-action",
+      "timestamp": "2026-01-01T12:10:00Z",
+      "phase": "action",
+      "dominant_frequency_hz": 10.8,
+      "peak_amplitude": 0.7,
+      "power_spectral_density": 0.25,
+      "session_day": 1,
+      "sampling_duration_sec": 30
+    },
+  
+    {
+      "session_id": "pt-day2-rest",
+      "timestamp": "2026-01-02T12:00:00Z",
+      "phase": "rest",
+      "dominant_frequency_hz": 9.8,
+      "peak_amplitude": 0.45,
+      "power_spectral_density": 0.16,
+      "session_day": 2,
+      "sampling_duration_sec": 30
+    },
+    {
+      "session_id": "pt-day2-postural",
+      "timestamp": "2026-01-02T12:05:00Z",
+      "phase": "postural",
+      "dominant_frequency_hz": 10.4,
+      "peak_amplitude": 0.65,
+      "power_spectral_density": 0.22,
+      "session_day": 2,
+      "sampling_duration_sec": 30
+    },
+    {
+      "session_id": "pt-day2-action",
+      "timestamp": "2026-01-02T12:10:00Z",
+      "phase": "action",
+      "dominant_frequency_hz": 11.0,
+      "peak_amplitude": 0.75,
+      "power_spectral_density": 0.26,
+      "session_day": 2,
+      "sampling_duration_sec": 30
+    },
+  
+    {
+      "session_id": "pt-day3-rest",
+      "timestamp": "2026-01-03T12:00:00Z",
+      "phase": "rest",
+      "dominant_frequency_hz": 9.6,
+      "peak_amplitude": 0.42,
+      "power_spectral_density": 0.14,
+      "session_day": 3,
+      "sampling_duration_sec": 30
+    },
+    {
+      "session_id": "pt-day3-postural",
+      "timestamp": "2026-01-03T12:05:00Z",
+      "phase": "postural",
+      "dominant_frequency_hz": 10.1,
+      "peak_amplitude": 0.62,
+      "power_spectral_density": 0.21,
+      "session_day": 3,
+      "sampling_duration_sec": 30
+    },
+    {
+      "session_id": "pt-day3-action",
+      "timestamp": "2026-01-03T12:10:00Z",
+      "phase": "action",
+      "dominant_frequency_hz": 10.9,
+      "peak_amplitude": 0.72,
+      "power_spectral_density": 0.24,
+      "session_day": 3,
+      "sampling_duration_sec": 30
+    }
+  ]
+  

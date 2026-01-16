@@ -1,0 +1,83 @@
+.classification-summary {
+  margin-bottom: 24px;
+}
+
+.classification-details {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.classification-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.classification-label {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+.classification-value {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1976d2;
+}
+
+.classification-reasoning {
+  margin-top: 20px;
+  padding: 16px;
+  background-color: #f5f5f5;
+  border-radius: 4px;
+}
+
+.classification-reasoning strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.classification-reasoning p {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.classification-metrics {
+  margin-top: 20px;
+}
+
+.classification-metrics h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.metric-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+}
+
+.metric-label {
+  font-size: 12px;
+  color: #666;
+}
+
+.metric-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1976d2;
+}

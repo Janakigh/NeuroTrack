@@ -1,0 +1,32 @@
+{
+  "example_tremor_session": {
+    "session_id": "550e8400-e29b-41d4-a716-446655440000",
+    "timestamp": "2024-01-15T10:30:00.000Z",
+    "phase": "rest",
+    "dominant_frequency_hz": 5.2,
+    "peak_amplitude": 0.0045,
+    "power_spectral_density": 0.00012,
+    "session_day": 1,
+    "sampling_duration_sec": 30
+  },
+  "example_questionnaire": {
+    "session_id": "550e8400-e29b-41d4-a716-446655440000",
+    "age": 65,
+    "symptomDuration": 24,
+    "medication": true,
+    "lossOfSmell": 3,
+    "sleepDisorder": 2,
+    "constipation": 1,
+    "anxietyDepression": 2,
+    "slownessOfMovement": 4,
+    "muscleStiffness": 3,
+    "balanceIssues": 2,
+    "handwritingDifficulty": 3
+  },
+  "curl_examples": {
+    "submit_tremor_data": "curl -X POST http://localhost:3001/api/tremor -H 'Content-Type: application/json' -d @example_tremor_session.json",
+    "submit_questionnaire": "curl -X POST http://localhost:3001/api/questionnaire -H 'Content-Type: application/json' -d @example_questionnaire.json",
+    "get_sessions": "curl http://localhost:3001/api/tremor/550e8400-e29b-41d4-a716-446655440000",
+    "generate_report": "curl http://localhost:3001/api/report/550e8400-e29b-41d4-a716-446655440000 --output report.pdf"
+  }
+}

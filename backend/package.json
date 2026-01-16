@@ -1,0 +1,26 @@
+{
+  "name": "tremor-screening-backend",
+  "version": "1.0.0",
+  "description": "Backend API for tremor screening PWA",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": ["tremor", "screening", "medical", "imu"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "mongoose": "^8.0.3",
+    "uuid": "^9.0.1",
+    "pdfkit": "^0.14.0",
+    "chartjs-node-canvas": "^4.1.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}

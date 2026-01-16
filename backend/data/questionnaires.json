@@ -1,0 +1,16 @@
+[
+  {
+    "session_id": "3b3bec00-6800-41e6-9a13-0015fd0139d7",
+    "age": 21,
+    "symptomDuration": 0,
+    "medication": false,
+    "lossOfSmell": 0,
+    "sleepDisorder": 0,
+    "constipation": 0,
+    "anxietyDepression": 0,
+    "slownessOfMovement": 0,
+    "muscleStiffness": 0,
+    "balanceIssues": 0,
+    "handwritingDifficulty": 0
+  }
+]
